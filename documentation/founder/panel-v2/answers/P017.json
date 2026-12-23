@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "I'm behind on forms and the audit is coming, so I'd try the free one, and if the values really trace back to our documents I'd pay for one more urgent one. No subscription means I can stop without asking anyone for a budget line.",
+  "objection": "Our data is scattered and out of date, so I fear I'd spend weeks digging out documents and then still have to check every value myself, and I'm the one responsible if something is wrong.",
+  "would_change_my_mind": "If the free form came back mostly flagged as missing or outdated, or cost me more time to feed and check than filling it myself, I would not pay for any.",
+  "price_too_cheap": 10,
+  "price_cheap": 25,
+  "price_expensive": 60,
+  "price_too_expensive": 100
+}

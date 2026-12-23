@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I'm behind and would love the help, but I can't put 2,000 to 5,000 euros setup on a company with no references, when half our customers make us use their own portals and you don't fill those. I'd still have to check every value before approving it, and I'd have to get my MD to sign off.",
+  "objection": "Half our customers force us into their own portals, so I'd be paying and still doing that half by hand, and if a filled allergen value is wrong it's my name on the approval.",
+  "would_change_my_mind": "A free trial on a few of our real forms, including allergen ones, with no setup fee and monthly cancellation, showing that checking them takes me a fraction of the time it takes to fill them myself.",
+  "price_too_cheap": 100,
+  "price_cheap": 250,
+  "price_expensive": 500,
+  "price_too_expensive": 800
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "No setup fee and 40 euros a form is easy to carry, but I am not handing recipe and specification data to a new company with no references, least of all with an IFS audit a few weeks away. An NDA and EU hosting do not tell me they get allergens right, and the responsibility stays with me.",
+  "objection": "Our documents are scattered and partly out of date, so my QA person would spend time collecting files, chasing flagged gaps and checking every value, while we still carry the liability and a stranger holds our recipes.",
+  "would_change_my_mind": "Two or three comparable German food producers I can phone, who have used it on real customer specifications without errors or data problems and with little preparation work on their side.",
+  "price_too_cheap": 15,
+  "price_cheap": 30,
+  "price_expensive": 70,
+  "price_too_expensive": 120
+}

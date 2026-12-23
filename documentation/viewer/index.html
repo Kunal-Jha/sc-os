@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <title>Documentation</title>
+  <link rel="stylesheet" href="/fonts.css">
+  <link rel="stylesheet" href="/app.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-text">
+      <p class="eyebrow">Documentation</p>
+      <h1>Supply-Chain OS</h1>
+      <p class="lede">Reads the files in this folder. An edit shows up here without rebuilding the page.</p>
+    </div>
+    <nav id="tabs" class="tabs" aria-label="Groups"></nav>
+  </header>
+  <div class="layout">
+    <aside class="docs" aria-label="Documents">
+      <p class="eyebrow">Documents</p>
+      <div id="doc-list"></div>
+    </aside>
+    <div class="read" id="read">
+      <p class="path" id="current-path"></p>
+      <article id="doc"></article>
+    </div>
+    <aside class="sections" aria-label="On this page">
+      <p class="eyebrow">On this page</p>
+      <nav id="section-list"></nav>
+    </aside>
+  </div>
+  <script src="/vendor/marked.min.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

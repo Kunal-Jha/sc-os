@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I'd check every allergen value against the source anyway, and with an IFS audit a few weeks away I'm not handing customer forms and our spec data to a new company with no references. I might try the free one on a form I've already filled, but I wouldn't pay yet.",
+  "objection": "I have to check every value anyway, and if one allergen is wrong it's our recall and my responsibility, not yours, so what do I really save?",
+  "would_change_my_mind": "A free test on an already-completed form coming back with zero allergen errors and source links that let me verify each value in a few minutes, plus a reference from a food producer like us.",
+  "price_too_cheap": 10,
+  "price_cheap": 25,
+  "price_expensive": 50,
+  "price_too_expensive": 80
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I check every allergen value myself anyway, and I won't pay 2,000 euros or more in setup to a new company nobody can vouch for. Half our customers force us into their own portals, so a big part of the typing would still be ours.",
+  "objection": "One wrong allergen means a recall with my name on it, and if I still have to check every value and fill the portals myself, how much time do I really save?",
+  "would_change_my_mind": "A trial on our real forms, including the recently changed recipe, with no setup fee and monthly cancellation, where every value traces correctly to the current document version and I find not a single allergen error.",
+  "price_too_cheap": 80,
+  "price_cheap": 150,
+  "price_expensive": 300,
+  "price_too_expensive": 500
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Our recipes and specs already sit in our software and I expect that to cover this; a new template is a one-off mapping job, not a reason to pay a setup fee and a monthly fee to a company with no references. Half our customers force us into their own portals anyway, and you don't fill those.",
+  "objection": "Half our customers force us into their own portals, and for the rest I would still have to check every allergen value myself while handing our recipe data to a new company nobody can vouch for.",
+  "would_change_my_mind": "The free test form comes back in the customer's new template with no errors, pulled straight from our existing system with no setup project, and a comparable food producer confirms it works.",
+  "price_too_cheap": 100,
+  "price_cheap": 250,
+  "price_expensive": 500,
+  "price_too_expensive": 800
+}

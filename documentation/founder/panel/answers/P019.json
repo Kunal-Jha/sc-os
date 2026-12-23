@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I might send the free form to see the output, but I won't pay 2,000 euros or more in setup to a new company with no references, especially when half our customers make us use their own portals. I'd also have to check it against turnus.ai and Passionfruit first.",
+  "objection": "Half our customers force us into their own portals, so this leaves a big part of the work with me, and I still have to check every value before I sign it off.",
+  "would_change_my_mind": "A free form filled correctly on our key customer's new template, with no invented or outdated values and clean source links, followed by a month-to-month trial with no setup fee.",
+  "price_too_cheap": 100,
+  "price_cheap": 200,
+  "price_expensive": 400,
+  "price_too_expensive": 600
+}

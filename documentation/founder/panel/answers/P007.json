@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I won't commit 2,000 to 5,000 euros of unbudgeted setup to a new company with no references, when a wrong allergen or spec value goes to my key customer under our name. I am already looking at tools like turnus.ai and Passionfruit and would want to compare first, though I might send you that changed spec template for the free trial.",
+  "objection": "There is no budget line for this, and I cannot tell who is liable or how much checking my QA person still has to do before anything goes out.",
+  "would_change_my_mind": "A free filled form that my QA lead finds nearly error-free with correct source links, followed by a monthly trial with no setup fee that I can cancel any month.",
+  "price_too_cheap": 100,
+  "price_cheap": 250,
+  "price_expensive": 500,
+  "price_too_expensive": 800
+}

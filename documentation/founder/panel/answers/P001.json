@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "We get a few forms a month and we manage by copying from last year's answers, so 2,000 to 5,000 euros setup plus 300 a month is too much for that. With the recipe change, old answers need checking anyway, but I am not handing that to a new company with no references.",
+  "objection": "Who is liable if an allergen is wrong? My QA person still has to check every value, and our name is on the form.",
+  "would_change_my_mind": "No setup fee, written and insured liability for transcription errors, and proof on our own forms that after a recipe change it flags every outdated value and every affected customer.",
+  "price_too_cheap": 50,
+  "price_cheap": 100,
+  "price_expensive": 200,
+  "price_too_expensive": 350
+}

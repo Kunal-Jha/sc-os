@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I check every allergen value myself anyway, and with no references I won't put a few thousand euros of setup plus a monthly fee on a new company, least of all with the IFS audit a few weeks away. The free form is interesting, but that's not buying.",
+  "objection": "I will have to check every value anyway, so what do I save? If one allergen is pulled from an outdated spec and I miss it because the sheet looks finished, that's a recall with my name on the approval.",
+  "would_change_my_mind": "A free test on a real, nasty allergen form after the audit where every value is correct, linked to the current document version, gaps are flagged instead of guessed, and checking it takes me a fraction of the time, with no large setup fee.",
+  "price_too_cheap": 80,
+  "price_cheap": 150,
+  "price_expensive": 300,
+  "price_too_expensive": 500
+}

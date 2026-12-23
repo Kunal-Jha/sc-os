@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "timing",
+  "reason": "I am behind on forms, but with the IFS audit a few weeks away I cannot spend time collecting and cleaning documents for a setup. And I am not putting a few thousand euros in front of my boss for a new company nobody else has used yet.",
+  "objection": "Our data is scattered and partly out of date, so I would have to tidy it all up first and then check every value they fill in anyway; if something old goes to a customer with my approval on it, that is my problem.",
+  "would_change_my_mind": "After the audit, a free form that comes back correct from our documents as they are, with outdated or missing values clearly flagged, in under an hour of my time and with no setup fee until that is proven.",
+  "price_too_cheap": 150,
+  "price_cheap": 350,
+  "price_expensive": 650,
+  "price_too_expensive": 900
+}

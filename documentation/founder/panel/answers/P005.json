@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "I only get a few forms a month and mostly copy from last year's answers, so 2,000 to 5,000 euros setup plus 300 a month is far too much for that. With an IFS audit in a few weeks I am also not going to bring in a new supplier.",
+  "objection": "There are software tools that already do this, and you are new with no references, yet I would be handing you our specifications and certificates while my QA person still has to check everything.",
+  "would_change_my_mind": "No setup fee and pay per form without a subscription, after the free one comes back correct and saves my QA person real time.",
+  "price_too_cheap": 40,
+  "price_cheap": 100,
+  "price_expensive": 200,
+  "price_too_expensive": 300
+}

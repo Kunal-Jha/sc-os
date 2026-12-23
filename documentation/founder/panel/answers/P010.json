@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "We only get a few of these a month, and I would still check every value myself, so I can't justify 2,000 euros or more in setup plus 300 a month. A new company with no references makes that even harder to take to my boss.",
+  "objection": "If one allergen is filled in wrong and I miss it because it looks finished and sourced, we could be facing a recall, and I don't know yet that your people and AI get it right.",
+  "would_change_my_mind": "No setup fee and pay per form, after the free test on one of our real specifications comes back with every allergen value correct and traceable to the right, current document.",
+  "price_too_cheap": 50,
+  "price_cheap": 100,
+  "price_expensive": 200,
+  "price_too_expensive": 300
+}

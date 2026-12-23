@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I check every allergen value myself anyway, and I am not going to hand our recipes and supplier names to a new company that has no reference customer. Being short one person in quality hurts, but a wrong value could mean a recall and that would be mine to answer for.",
+  "objection": "Our recipes and supplier names are confidential, and I don't know who on your side sees them, what the AI does with them, or who pays if a filled value is wrong.",
+  "would_change_my_mind": "A German food producer of our size that has used it for some months and tells me on the phone the values were correct, together with a signed confidentiality and data agreement that excludes AI training on our data and says who is liable for errors.",
+  "price_too_cheap": 100,
+  "price_cheap": 200,
+  "price_expensive": 400,
+  "price_too_expensive": 650
+}

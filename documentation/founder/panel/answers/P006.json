@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "I get a few forms a month and mostly copy from last year's answers, so it's a manageable load. A customer changing its template annoys me once, but it doesn't justify 2,000 to 5,000 euros setup and then 300 a month.",
+  "objection": "I will have to check every value anyway, so what do I save? And I'd be handing our specifications and certificates to a new company that has no references.",
+  "would_change_my_mind": "No setup fee and paying per form, after the free one showed that checking it took me a fraction of the time of doing it myself, with no wrong allergen or specification values.",
+  "price_too_cheap": 50,
+  "price_cheap": 100,
+  "price_expensive": 200,
+  "price_too_expensive": 300
+}

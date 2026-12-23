@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "I only get a few forms a month and copy most of it from last year's answers, so the load is manageable. With the IFS audit a few weeks away, I am not going to start sending our documents to a new company with no references.",
+  "objection": "There are software tools that already do this, and with a new firm I still carry the responsibility, so we would have to check every value anyway.",
+  "would_change_my_mind": "Two or three German food producers of our size who have used it for some months and confirm the filled forms were correct and accepted by their customers, after which I would try the free form in a quieter week.",
+  "price_too_cheap": 10,
+  "price_cheap": 25,
+  "price_expensive": 55,
+  "price_too_expensive": 90
+}

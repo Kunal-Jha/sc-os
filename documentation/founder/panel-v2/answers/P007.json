@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": true,
+  "purchases_first_month": 3,
+  "reason_code": "convenience",
+  "reason": "At 40 euros a form with no setup or subscription I don't need a budget line, and a key customer has just changed its template, so I'd send that one as the free test and pay for a few more only if my QA person finds it needs little correcting.",
+  "objection": "You are new with no references, a team of people will see our specifications, and the responsibility for any wrong value stays with me, so if QA has to check every line against the source anyway I haven't saved much compared with a tool like turnus.ai or Passionfruit.",
+  "would_change_my_mind": "If the free form came back slowly or with wrong or unsupported values, so that checking it took my QA person nearly as long as filling it in, I would stop there.",
+  "price_too_cheap": 10,
+  "price_cheap": 25,
+  "price_expensive": 65,
+  "price_too_expensive": 110
+}

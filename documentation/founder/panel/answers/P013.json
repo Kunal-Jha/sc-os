@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I am not handing our specifications and recipe details to a new company with no references, least of all weeks before an IFS audit. Our data is scattered and out of date, so setting this up would land on my people before it saved them anything.",
+  "objection": "If the source documents are old or contradict each other, you will link a wrong value very neatly, my QA person still has to check every line, and it is our name on the declaration.",
+  "would_change_my_mind": "A reference from a German food producer of our size that has used it for several months and passed an IFS audit, someone I can phone myself.",
+  "price_too_cheap": 150,
+  "price_cheap": 300,
+  "price_expensive": 700,
+  "price_too_expensive": 1100
+}

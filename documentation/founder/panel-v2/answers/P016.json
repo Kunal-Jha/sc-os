@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": true,
+  "purchases_first_month": 3,
+  "reason_code": "need",
+  "reason": "I'm behind on forms, and at 40 euros with no subscription and the first one free I can test it on the changed template and pay for a few more if the values hold up. It only helps with the files, not the portals, so I wouldn't send everything through it.",
+  "objection": "Half our customers force us into their own portals, and I still have to check every value and answer for it, from a company with no references.",
+  "would_change_my_mind": "If the free form came back with wrong or badly sourced values, so that checking it took about as long as filling it myself, I'd drop it.",
+  "price_too_cheap": 10,
+  "price_cheap": 25,
+  "price_expensive": 60,
+  "price_too_expensive": 100
+}

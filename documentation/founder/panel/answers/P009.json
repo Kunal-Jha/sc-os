@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I only get a few forms a month and can mostly copy from last year, so I'm not going to ask my boss for thousands in setup plus 300 a month and hand our recipes to a new company nobody has used yet. My headache right now is telling customers about a recipe change, and I'd still have to check and approve every value myself.",
+  "objection": "Our recipes and supplier names are confidential, and I don't know who on your team or which AI would see them, or what happens if a wrong allergen value goes out with my approval on it.",
+  "would_change_my_mind": "No setup fee and pay per form with monthly cancellation, plus a signed NDA and data processing agreement stating who sees our recipes and that they are never used for training, ideally with one food producer as a reference.",
+  "price_too_cheap": 50,
+  "price_cheap": 120,
+  "price_expensive": 250,
+  "price_too_expensive": 400
+}

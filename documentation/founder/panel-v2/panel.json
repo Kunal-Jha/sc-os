@@ -1,0 +1,97 @@
+{
+ "n": 20,
+ "seed": 7,
+ "customer": {
+  "business": "Supplier answer desk for food producers (working name Supply-Chain OS)",
+  "target": "QA leads and owners or managing directors of German food producers with 20 to 250 staff that supply restaurant chains, contract caterers, hotel groups and wholesalers. The figure given as your earnings is your own salary; you are deciding about your company's money, in euros",
+  "where": "Germany",
+  "age": [
+   28,
+   62
+  ],
+  "segments": [
+   {
+    "name": "QA lead at a producer of 20 to 49 staff",
+    "share": 0.25,
+    "income": [
+     45000,
+     65000
+    ]
+   },
+   {
+    "name": "Owner or MD of a producer of 20 to 49 staff",
+    "share": 0.2,
+    "income": [
+     70000,
+     120000
+    ]
+   },
+   {
+    "name": "QA lead at a producer of 50 to 250 staff",
+    "share": 0.35,
+    "income": [
+     55000,
+     85000
+    ]
+   },
+   {
+    "name": "MD of a producer of 50 to 250 staff",
+    "share": 0.2,
+    "income": [
+     100000,
+     200000
+    ]
+   }
+  ],
+  "behaviours": [
+   {
+    "name": "Drowning in demands",
+    "share": 0.2,
+    "how": "Handles well over 10 customer forms a month and is behind."
+   },
+   {
+    "name": "Manageable load",
+    "share": 0.25,
+    "how": "Gets a few forms a month and copies from last year's answers."
+   },
+   {
+    "name": "Allergen cautious",
+    "share": 0.2,
+    "how": "Checks every value personally because a wrong allergen could mean a recall."
+   },
+   {
+    "name": "Already has software",
+    "share": 0.15,
+    "how": "Keeps recipes and specs in ERP or specification software and expects it to cover this."
+   },
+   {
+    "name": "Evaluating AI tools",
+    "share": 0.1,
+    "how": "Has seen questionnaire tools such as turnus.ai or Passionfruit and compares any offer with them."
+   },
+   {
+    "name": "Wary of new vendors",
+    "share": 0.1,
+    "how": "Does not hand recipes to a young company without references."
+   }
+  ],
+  "objections": [
+   "I will have to check every value anyway, so what do I save?",
+   "Our recipes and supplier names are confidential",
+   "Who is liable if an allergen is wrong?",
+   "We only get a few of these a month",
+   "Our data is scattered and out of date; setting this up is more work for me",
+   "Half our customers force us into their own portals",
+   "There are software tools that already do this",
+   "There is no budget line for this"
+  ],
+  "habits": [
+   "an IFS audit is coming up in a few weeks",
+   "a key customer just changed its specification template",
+   "a recipe changed recently and several customers need to be told",
+   "you are short one person in quality",
+   "it is a fairly quiet week"
+  ]
+ },
+ "pitch": "Forward us any customer request (specification form, allergen declaration, certificate request, self-assessment) and get it back filled in your customer's own format, every value linked to its source document; outdated or missing values are flagged, not guessed.\nYour QA person approves it before anything is sent. A team of people works with AI behind the service. Portals your customers require are not filled automatically.\nBefore you send any document we sign a confidentiality and data processing agreement: EU hosting, no AI training on your data. The written terms say that your approval is final and you remain responsible for what you send.\nFor food producers in Germany. We are a new company with no reference customers yet.\nPrice: no setup fee, no subscription, 40 euros per filled form. Stop whenever you like. The first of your real specification forms is free.\n(If asked about prices, think of the price per filled form in euros.)"
+}

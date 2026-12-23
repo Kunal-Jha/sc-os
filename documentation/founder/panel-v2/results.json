@@ -1,0 +1,172 @@
+{
+ "business": "Supplier answer desk for food producers (working name Supply-Chain OS)",
+ "seed": 7,
+ "dealt": 20,
+ "answered": 20,
+ "skipped": [],
+ "buys": 5,
+ "passes": 15,
+ "buy_rate": 0.25,
+ "by_segment": [
+  [
+   "QA lead at a producer of 20 to 49 staff",
+   5,
+   0.4
+  ],
+  [
+   "MD of a producer of 50 to 250 staff",
+   4,
+   0.25
+  ],
+  [
+   "Owner or MD of a producer of 20 to 49 staff",
+   4,
+   0.25
+  ],
+  [
+   "QA lead at a producer of 50 to 250 staff",
+   7,
+   0.14285714285714285
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Drowning in demands",
+   4,
+   0.75
+  ],
+  [
+   "Evaluating AI tools",
+   2,
+   0.5
+  ],
+  [
+   "Allergen cautious",
+   4,
+   0.25
+  ],
+  [
+   "Manageable load",
+   5,
+   0.0
+  ],
+  [
+   "Wary of new vendors",
+   2,
+   0.0
+  ],
+  [
+   "Already has software",
+   3,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "$63,000 to $90,000",
+   7,
+   0.42857142857142855
+  ],
+  [
+   "under $63,000",
+   6,
+   0.16666666666666666
+  ],
+  [
+   "$90,000 and up",
+   7,
+   0.14285714285714285
+  ]
+ ],
+ "why_not": [
+  [
+   "habit",
+   7,
+   [
+    "We get only a few forms a month and copy from last year's answers, so it's manageable. My job right now is telling customers about the recipe change, and with a new company with no references I'd still have to check every allergen line myself.",
+    "Our specs and recipes already sit in our software, and half our customers make us use their portals, which you don't fill. For what is left I would still have to check every value myself, and I don't want to set up a second route for that."
+   ],
+   [
+    "P001",
+    "P003"
+   ]
+  ],
+  [
+   "trust",
+   6,
+   [
+    "Spec forms mean handing over recipe and supplier details, and I won't do that with a new company that has no references, even with an agreement and a free first form. It's a quiet week, so I can fill them in myself, and I'd look at established software first.",
+    "I'd check every allergen value against the source anyway, and with an IFS audit a few weeks away I'm not handing customer forms and our spec data to a new company with no references. I might try the free one on a form I've already filled, but I wouldn't pay yet."
+   ],
+   [
+    "P002",
+    "P008"
+   ]
+  ],
+  [
+   "need",
+   1,
+   [
+    "I only get a few forms a month and copy most of it from last year's answers, so the load is manageable. With the IFS audit a few weeks away, I am not going to start sending our documents to a new company with no references."
+   ],
+   [
+    "P005"
+   ]
+  ],
+  [
+   "convenience",
+   1,
+   [
+    "I am behind, and before you could fill anything I would have to dig out our specs and certificates, check which are current and get an agreement signed. I might send the free form when I get a quiet hour, but I am not committing to paid ones this month."
+   ],
+   [
+    "P011"
+   ]
+  ]
+ ],
+ "why_yes": [
+  [
+   "convenience",
+   3,
+   [
+    "At 40 euros a form with no setup or subscription I don't need a budget line, and a key customer has just changed its template, so I'd send that one as the free test and pay for a few more only if my QA person finds it needs little correcting.",
+    "With a recipe change and several customers to update, I'd try the free form on a real specification, and at 40 euros with nothing to cancel I might pay for one or two more that aren't portal ones. I would still check every allergen value myself."
+   ],
+   [
+    "P007",
+    "P014"
+   ]
+  ],
+  [
+   "need",
+   2,
+   [
+    "I'm behind on forms, and at 40 euros with no subscription and the first one free I can test it on the changed template and pay for a few more if the values hold up. It only helps with the files, not the portals, so I wouldn't send everything through it.",
+    "I'm behind on forms and the audit is coming, so I'd try the free one, and if the values really trace back to our documents I'd pay for one more urgent one. No subscription means I can stop without asking anyone for a budget line."
+   ],
+   [
+    "P016",
+    "P017"
+   ]
+  ]
+ ],
+ "flip": [
+  "A free first form on one of the customers affected by the recipe change that correctly flags every outdated value and saves my QA person real time, plus one German food producer I could phone as a reference.",
+  "A reference from a German food producer of our size that has used it for some months, whose QA lead I can phone myself.",
+  "A food producer like us that has used it for a few months and can confirm the filled forms were correct, including after a customer changed its template.",
+  "A German food producer like ours telling me that checking your filled form takes a few minutes instead of the hours it takes to fill it, with no wrong values over several months.",
+  "Two or three German food producers of our size who have used it for some months and confirm the filled forms were correct and accepted by their customers, after which I would try the free form in a quieter week.",
+  "The free form on the new template comes back nearly complete, with every source link correct, and checking it takes a quarter of the time it takes us to do it ourselves.",
+  "A free test on an already-completed form coming back with zero allergen errors and source links that let me verify each value in a few minutes, plus a reference from a food producer like us.",
+  "A reference from a German food producer like ours that has used it for some months, confirming that supplier and recipe data stayed protected and that the filled forms needed hardly any corrections, especially after a recipe change.",
+  "A reference from a comparable German food producer showing that allergen values came back correct and traceable over several months.",
+  "A free real form, built from a messy folder I can dump on you without sorting it, that comes back mostly filled and correct and saves me clearly more time than checking it costs.",
+  "A food producer like us that I can phone, who has used it for some months and confirms that the allergen values were right against the sources and that their data stayed confidential.",
+  "Two or three comparable German food producers I can phone, who have used it on real customer specifications without errors or data problems and with little preparation work on their side.",
+  "References from comparable German food producers showing allergen values came back correct over many forms, on customer formats that our own software cannot fill.",
+  "A comparable German food producer as a reference who has used it through a recipe change and can show that outdated allergen values were reliably flagged.",
+  "The free form on our key customer's new template comes back quickly and complete, with correct source links and no wrong values, so that checking it takes me a few minutes instead of filling it myself."
+ ],
+ "purchases_first_month_per_buyer": 2.4,
+ "price_answers": 20
+}

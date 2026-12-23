@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Omar",
+  "age": 28,
+  "segment": "MD of a producer of 50 to 250 staff",
+  "income": 148000,
+  "behaviour": "Manageable load",
+  "behaviour_how": "Gets a few forms a month and copies from last year's answers.",
+  "objection": "Who is liable if an allergen is wrong?",
+  "habit": "a recipe changed recently and several customers need to be told"
+ },
+ {
+  "id": "P002",
+  "name": "Raj",
+  "age": 46,
+  "segment": "QA lead at a producer of 50 to 250 staff",
+  "income": 55000,
+  "behaviour": "Wary of new vendors",
+  "behaviour_how": "Does not hand recipes to a young company without references.",
+  "objection": "There are software tools that already do this",
+  "habit": "it is a fairly quiet week"
+ },
+ {
+  "id": "P003",
+  "name": "Emil",
+  "age": 51,
+  "segment": "QA lead at a producer of 50 to 250 staff",
+  "income": 73000,
+  "behaviour": "Already has software",
+  "behaviour_how": "Keeps recipes and specs in ERP or specification software and expects it to cover this.",
+  "objection": "Half our customers force us into their own portals",
+  "habit": "a key customer just changed its specification template"
+ },
+ {
+  "id": "P004",
+  "name": "Owen",
+  "age": 60,
+  "segment": "MD of a producer of 50 to 250 staff",
+  "income": 195000,
+  "behaviour": "Manageable load",
+  "behaviour_how": "Gets a few forms a month and copies from last year's answers.",
+  "objection": "I will have to check every value anyway, so what do I save?",
+  "habit": "you are short one person in quality"
+ },
+ {
+  "id": "P005",
+  "name": "Sana",
+  "age": 53,
+  "segment": "Owner or MD of a producer of 20 to 49 staff",
+  "income": 90000,
+  "behaviour": "Manageable load",
+  "behaviour_how": "Gets a few forms a month and copies from last year's answers.",
+  "objection": "There are software tools that already do this",
+  "habit": "an IFS audit is coming up in a few weeks"
+ },
+ {
+  "id": "P006",
+  "name": "Maya",
+  "age": 58,
+  "segment": "Owner or MD of a producer of 20 to 49 staff",
+  "income": 102000,
+  "behaviour": "Manageable load",
+  "behaviour_how": "Gets a few forms a month and copies from last year's answers.",
+  "objection": "I will have to check every value anyway, so what do I save?",
+  "habit": "a key customer just changed its specification template"
+ },
+ {
+  "id": "P007",
+  "name": "Selin",
+  "age": 32,
+  "segment": "MD of a producer of 50 to 250 staff",
+  "income": 198000,
+  "behaviour": "Evaluating AI tools",
+  "behaviour_how": "Has seen questionnaire tools such as turnus.ai or Passionfruit and compares any offer with them.",
+  "objection": "There is no budget line for this",
+  "habit": "a key customer just changed its specification template"
+ },
+ {
+  "id": "P008",
+  "name": "Ruby",
+  "age": 35,
+  "segment": "QA lead at a producer of 20 to 49 staff",
+  "income": 52000,
+  "behaviour": "Allergen cautious",
+  "behaviour_how": "Checks every value personally because a wrong allergen could mean a recall.",
+  "objection": "I will have to check every value anyway, so what do I save?",
+  "habit": "an IFS audit is coming up in a few weeks"
+ },
+ {
+  "id": "P009",
+  "name": "Nora",
+  "age": 28,
+  "segment": "QA lead at a producer of 50 to 250 staff",
+  "income": 72000,
+  "behaviour": "Manageable load",
+  "behaviour_how": "Gets a few forms a month and copies from last year's answers.",
+  "objection": "Our recipes and supplier names are confidential",
+  "habit": "a recipe changed recently and several customers need to be told"
+ },
+ {
+  "id": "P010",
+  "name": "Fatima",
+  "age": 29,
+  "segment": "QA lead at a producer of 20 to 49 staff",
+  "income": 46000,
+  "behaviour": "Allergen cautious",
+  "behaviour_how": "Checks every value personally because a wrong allergen could mean a recall.",
+  "objection": "We only get a few of these a month",
+  "habit": "it is a fairly quiet week"
+ },
+ {
+  "id": "P011",
+  "name": "Tariq",
+  "age": 52,
+  "segment": "QA lead at a producer of 50 to 250 staff",
+  "income": 59000,
+  "behaviour": "Drowning in demands",
+  "behaviour_how": "Handles well over 10 customer forms a month and is behind.",
+  "objection": "Our data is scattered and out of date; setting this up is more work for me",
+  "habit": "a recipe changed recently and several customers need to be told"
+ },
+ {
+  "id": "P012",
+  "name": "Felix",
+  "age": 51,
+  "segment": "Owner or MD of a producer of 20 to 49 staff",
+  "income": 94000,
+  "behaviour": "Allergen cautious",
+  "behaviour_how": "Checks every value personally because a wrong allergen could mean a recall.",
+  "objection": "Our recipes and supplier names are confidential",
+  "habit": "you are short one person in quality"
+ },
+ {
+  "id": "P013",
+  "name": "Zoe",
+  "age": 57,
+  "segment": "MD of a producer of 50 to 250 staff",
+  "income": 148000,
+  "behaviour": "Wary of new vendors",
+  "behaviour_how": "Does not hand recipes to a young company without references.",
+  "objection": "Our data is scattered and out of date; setting this up is more work for me",
+  "habit": "an IFS audit is coming up in a few weeks"
+ },
+ {
+  "id": "P014",
+  "name": "Dev",
+  "age": 37,
+  "segment": "Owner or MD of a producer of 20 to 49 staff",
+  "income": 75000,
+  "behaviour": "Allergen cautious",
+  "behaviour_how": "Checks every value personally because a wrong allergen could mean a recall.",
+  "objection": "Half our customers force us into their own portals",
+  "habit": "a recipe changed recently and several customers need to be told"
+ },
+ {
+  "id": "P015",
+  "name": "Yusuf",
+  "age": 58,
+  "segment": "QA lead at a producer of 50 to 250 staff",
+  "income": 80000,
+  "behaviour": "Already has software",
+  "behaviour_how": "Keeps recipes and specs in ERP or specification software and expects it to cover this.",
+  "objection": "Who is liable if an allergen is wrong?",
+  "habit": "it is a fairly quiet week"
+ },
+ {
+  "id": "P016",
+  "name": "Theo",
+  "age": 29,
+  "segment": "QA lead at a producer of 20 to 49 staff",
+  "income": 49000,
+  "behaviour": "Drowning in demands",
+  "behaviour_how": "Handles well over 10 customer forms a month and is behind.",
+  "objection": "Half our customers force us into their own portals",
+  "habit": "a key customer just changed its specification template"
+ },
+ {
+  "id": "P017",
+  "name": "Alma",
+  "age": 62,
+  "segment": "QA lead at a producer of 20 to 49 staff",
+  "income": 63000,
+  "behaviour": "Drowning in demands",
+  "behaviour_how": "Handles well over 10 customer forms a month and is behind.",
+  "objection": "Our data is scattered and out of date; setting this up is more work for me",
+  "habit": "an IFS audit is coming up in a few weeks"
+ },
+ {
+  "id": "P018",
+  "name": "Freya",
+  "age": 44,
+  "segment": "QA lead at a producer of 50 to 250 staff",
+  "income": 71000,
+  "behaviour": "Already has software",
+  "behaviour_how": "Keeps recipes and specs in ERP or specification software and expects it to cover this.",
+  "objection": "Who is liable if an allergen is wrong?",
+  "habit": "a recipe changed recently and several customers need to be told"
+ },
+ {
+  "id": "P019",
+  "name": "Harper",
+  "age": 42,
+  "segment": "QA lead at a producer of 20 to 49 staff",
+  "income": 56000,
+  "behaviour": "Evaluating AI tools",
+  "behaviour_how": "Has seen questionnaire tools such as turnus.ai or Passionfruit and compares any offer with them.",
+  "objection": "Half our customers force us into their own portals",
+  "habit": "a key customer just changed its specification template"
+ },
+ {
+  "id": "P020",
+  "name": "Emma",
+  "age": 40,
+  "segment": "QA lead at a producer of 50 to 250 staff",
+  "income": 79000,
+  "behaviour": "Drowning in demands",
+  "behaviour_how": "Handles well over 10 customer forms a month and is behind.",
+  "objection": "There are software tools that already do this",
+  "habit": "a key customer just changed its specification template"
+ }
+]

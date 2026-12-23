@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Our specs and recipes already sit in our software, and half our customers make us use their portals, which you don't fill. For what is left I would still have to check every value myself, and I don't want to set up a second route for that.",
+  "objection": "I am still responsible for every allergen and value, and I would be handing our specification data to a new company with no references that first needs access to our source documents.",
+  "would_change_my_mind": "A food producer like us that has used it for a few months and can confirm the filled forms were correct, including after a customer changed its template.",
+  "price_too_cheap": 10,
+  "price_cheap": 25,
+  "price_expensive": 60,
+  "price_too_expensive": 100
+}

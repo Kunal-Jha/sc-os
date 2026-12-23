@@ -1,0 +1,24 @@
+{
+ "business": "Supplier answer desk, pay per form",
+ "unit": "filled form",
+ "price": 40,
+ "variable": [
+  {"label": "Team time, 30 min at EUR 50/h (estimate)", "cost": 25.0},
+  {"label": "AI and processing (estimate)", "cost": 2.0},
+  {"label": "Payment and invoicing fees (estimate)", "cost": 0.5}
+ ],
+ "fixed_monthly": [
+  {"label": "Hosting, email, sign-in, monitoring", "cost": 300},
+  {"label": "Liability insurance (estimate)", "cost": 150},
+  {"label": "Accounting and legal (estimate)", "cost": 200},
+  {"label": "Outreach, travel, fairs (estimate)", "cost": 500}
+ ],
+ "startup": [
+  {"label": "Terms and data processing agreement (estimate)", "cost": 3000},
+  {"label": "Company formation fees (estimate)", "cost": 1000},
+  {"label": "Launch outreach (estimate)", "cost": 1000}
+ ],
+ "days_per_month": 1,
+ "plan_per_day": 72,
+ "ramp_per_day": [5, 7, 12, 14, 19, 24, 29, 34, 38, 43, 48, 53]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Our recipes and specs already sit in the ERP and specification software, and I expect that to produce these forms. I still have to check and approve every value, so I won't hand our recipe data to a new company with no references for that, especially with a recipe change just in.",
+  "objection": "If an allergen is wrong, it is on us and on my signature, not on them. After a recipe change an old document can still look like a valid source, so I would have to verify every line anyway.",
+  "would_change_my_mind": "A comparable German food producer as a reference who has used it through a recipe change and can show that outdated allergen values were reliably flagged.",
+  "price_too_cheap": 10,
+  "price_cheap": 25,
+  "price_expensive": 50,
+  "price_too_expensive": 80
+}

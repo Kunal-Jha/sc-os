@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "We get a few forms a month and we manage by copying from last year's answers. I might try the free one on the customer's new template, but I would not pay 40 euros while my QA person still has to check every value and I stay liable.",
+  "objection": "I will have to check every value anyway, and first I have to send our documents to a new company nobody can vouch for, so what do I save?",
+  "would_change_my_mind": "The free form on the new template comes back nearly complete, with every source link correct, and checking it takes a quarter of the time it takes us to do it ourselves.",
+  "price_too_cheap": 10,
+  "price_cheap": 25,
+  "price_expensive": 50,
+  "price_too_expensive": 90
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Our recipes and specs already sit in our software, and it should be producing these forms; I am not going to set up a second route through an outside company just because one week is quiet and the price is small.",
+  "objection": "Who is liable if an allergen is wrong? Your terms say I am, so I would still have to check every value myself, and I would be handing our recipe data to a new firm with no references.",
+  "would_change_my_mind": "References from comparable German food producers showing allergen values came back correct over many forms, on customer formats that our own software cannot fill.",
+  "price_too_cheap": 10,
+  "price_cheap": 25,
+  "price_expensive": 60,
+  "price_too_expensive": 100
+}
